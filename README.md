@@ -6,22 +6,19 @@ Soy estudiante de **2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)** e
 
 ## Tecnologías y formación
 
-- **Programación:** C, Java, Kotlin, Python, JavaScript y SQL.
+- **Programación:** C, Java, Kotlin, Python, Swift, JavaScript y SQL.
 - **Herramientas:** Git, GitHub, Visual Studio Code, IntelliJ IDEA y Eclipse.
 - **Sistemas:** Linux, Shell y fundamentos de cloud y ciberseguridad.
 - **42 Madrid:** aprendizaje práctico en C, resolución de problemas y metodología *peer-to-peer*.
 
-## Código y ejercicios destacados
+## Proyectos destacados
 
-En [**42-course**](https://github.com/Barbafebles/42-course) comparto trabajos formativos realizados durante mi paso por 42 Madrid. Entre los que he terminado están:
-
+- ❄️ [**chill**](https://github.com/Barbafebles/chill): panel de terminal en Swift que muestra CPU, memoria, temperatura, batería y red del Mac en tiempo real. Proyecto personal.
 - 🎮 [**so_long**](https://github.com/Barbafebles/42-course/tree/main/so_long): juego 2D en C con mapas y gráficos.
-- 🔀 [**push_swap**](https://github.com/Barbafebles/42-course/tree/main/push_swap_final): ordenación con pilas y operaciones limitadas.
-- 💬 [**minitalk**](https://github.com/Barbafebles/42-course/tree/main/minitalk%20final): comunicación entre procesos mediante señales Unix.
+- 🔀 [**push_swap**](https://github.com/Barbafebles/42-course/tree/main/push_swap): ordenación con dos pilas y operaciones limitadas, en C.
+- 💬 [**minitalk**](https://github.com/Barbafebles/42-course/tree/main/minitalk): comunicación entre procesos con señales Unix, en C.
 
-También encontrarás ejercicios de fundamentos de C como **libft**, **get_next_line** y **ft_printf**.
-
-> Son trabajos académicos y de aprendizaje, no experiencia laboral como desarrolladora.
+Los proyectos en C son de mi paso por 42 Madrid. El resto, como **libft**, **ft_printf** y **get_next_line**, está en [42-course](https://github.com/Barbafebles/42-course).
 
 ## Contacto
 
